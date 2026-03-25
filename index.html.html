@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO : title & description optimisés référencement local -->
+<title>Speedwash38 — Nettoyage Auto & Detailing à Grenoble | Fontaine 38</title>
+<meta name="description" content="Speedwash38 : spécialiste nettoyage voiture, lavage auto intérieur/extérieur et detailing à Fontaine (Grenoble, Isère 38). Formules A+, A++, Détailing. Réservez en ligne.">
+<meta name="keywords" content="nettoyage voiture Grenoble, lavage auto Grenoble, detailing Grenoble, nettoyage auto Fontaine, polish voiture Isère, nettoyage intérieur voiture, Speedwash38, detailing 38, lavage auto intérieur Grenoble">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Speedwash38">
+
+<!-- Open Graph (partage réseaux sociaux) -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Speedwash38 — Nettoyage Auto & Detailing Grenoble">
+<meta property="og:description" content="Nettoyage voiture professionnel à Fontaine-Grenoble. Lavage intérieur, extérieur, polish et detailing. Résultats garantis.">
+<meta property="og:url" content="https://www.speedwash38.com">
+<meta property="og:locale" content="fr_FR">
+
+<!-- Schema.org LocalBusiness (SEO local Google) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoWash",
+  "name": "Speedwash38",
+  "description": "Garage de nettoyage automobile, lavage auto intérieur et extérieur, polish et detailing à Fontaine, Grenoble.",
+  "url": "https://www.speedwash38.com",
+  "telephone": "+33617686616",
+  "email": "speedwash38@icloud.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "14 Rue Maréchal Joffre",
+    "addressLocality": "Fontaine",
+    "postalCode": "38600",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 45.1883776,
+    "longitude": 5.6961697
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "19:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/speedwash38/"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* ==============================================
+   DESIGN SYSTEM
+============================================== */
+:root {
+  --black:   #080808;
+  --dark:    #101010;
+  --card:    #161616;
+  --card2:   #1c1c1c;
+  --border:  #272727;
+  --white:   #f2f2f2;
+  --grey:    #777;
+  --grey2:   #aaa;
+  --accent:  #00c2ff;
+  --accent2: #008ec4;
+  --gold:    #c9a96e;
+  --green:   #22c55e;
+  --red:     #ef4444;
+
+  --font-d: 'Bebas Neue', sans-serif;
+  --font-b: 'Barlow', sans-serif;
+  --font-c: 'Barlow Condensed', sans-serif;
+
+  --r: 4px;
+  --ease: 0.28s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-b);
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { cursor: pointer; font-family: var(--font-b); }
+
+/* ==============================================
+   VIEWS
+============================================== */
+.view { display: none; }
+.view.active { display: block; }
+
+/* ==============================================
+   NAV
+============================================== */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 100;
+  height: 68px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 5vw;
+  background: rgba(8,8,8,.95);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+  transition: height var(--ease);
+}
+nav.compact { height: 56px; }
+
+.nav-logo {
+  font-family: var(--font-d);
+  font-size: 1.7rem;
+  letter-spacing: .04em;
+}
+.nav-logo em { color: var(--accent); font-style: normal; }
+
+.nav-links {
+  display: flex; gap: 2rem; list-style: none; align-items: center;
+}
+.nav-links a {
+  font-family: var(--font-c);
+  font-size: .82rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--grey);
+  transition: color var(--ease);
+  position: relative; padding-bottom: 3px;
+}
+.nav-links a::after {
+  content: ''; position: absolute; bottom: 0; left: 0;
+  width: 0; height: 1px;
+  background: var(--accent);
+  transition: width var(--ease);
+}
+.nav-links a:hover, .nav-links a.active { color: var(--white); }
+.nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
+
+.nav-rdv {
+  background: var(--accent) !important;
+  color: var(--black) !important;
+  padding: .45em 1.3em;
+  border-radius: var(--r);
+  font-weight: 700 !important;
+  transition: background var(--ease) !important;
+}
+.nav-rdv::after { display: none !important; }
+.nav-rdv:hover { background: #33d0ff !important; }
+
+/* Burger */
+.burger {
+  display: none; flex-direction: column; gap: 5px;
+  background: none; border: none; padding: 6px;
+}
+.burger span { display: block; width: 22px; height: 2px; background: var(--white); transition: var(--ease); }
+.burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; }
+.burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+.mob-menu {
+  display: none; position: fixed;
+  top: 68px; left: 0; right: 0;
+  background: rgba(8,8,8,.98);
+  border-bottom: 1px solid var(--border);
+  padding: 1.5rem 5vw;
+  z-index: 99;
+  flex-direction: column; gap: 1.2rem;
+}
+.mob-menu.open { display: flex; }
+.mob-menu a {
+  font-family: var(--font-c);
+  font-size: 1rem; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--grey);
+  transition: color var(--ease);
+}
+.mob-menu a:hover { color: var(--accent); }
+.mob-menu .nav-rdv {
+  display: inline-block; text-align: center;
+  color: var(--black) !important;
+  background: var(--accent);
+  padding: .6em 1.5em;
+  border-radius: var(--r);
+  font-weight: 700;
+  font-family: var(--font-c) !important;
+  font-size: .85rem; letter-spacing: .16em;
+}
+
+/* ==============================================
+   SHARED SECTION STYLES
+============================================== */
+.pt { padding-top: 68px; }
+.section-wrap { max-width: 1140px; margin: 0 auto; padding: 5rem 5vw; }
+.section-wrap.sm { max-width: 720px; }
+
+.s-label {
+  font-family: var(--font-c);
+  font-size: .72rem; letter-spacing: .28em;
+  text-transform: uppercase; color: var(--accent);
+  display: block; margin-bottom: .75rem;
+}
+.s-title {
+  font-family: var(--font-d);
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  line-height: 1; letter-spacing: .02em;
+}
+.s-sub {
+  color: var(--grey); font-size: .92rem;
+  font-style: italic; margin-top: .6rem;
+  max-width: 480px;
+}
+.s-head { margin-bottom: 3.5rem; text-align: center; }
+.s-head .s-sub { margin: .6rem auto 0; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  font-family: var(--font-c);
+  font-size: .86rem; font-weight: 700;
+  letter-spacing: .16em; text-transform: uppercase;
+  padding: .8em 2.2em; border-radius: var(--r);
+  border: none; transition: all var(--ease);
+}
+.btn-p { background: var(--accent); color: var(--black); }
+.btn-p:hover { background: #33d0ff; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,194,255,.25); }
+.btn-o { background: transparent; color: var(--white); border: 1px solid var(--border); }
+.btn-o:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.btn-full { width: 100%; text-align: center; }
+
+/* ==============================================
+   HERO
+============================================== */
+#view-home {
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  position: relative; overflow: hidden;
+}
+#view-home.active { display: flex; }
+
+.hero-glow {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 55% at 65% 35%, rgba(0,194,255,.07) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 5% 80%, rgba(0,140,190,.04) 0%, transparent 55%);
+}
+.hero-grid-bg {
+  position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(0,194,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,194,255,.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 90% 90% at 50% 50%, black 20%, transparent 100%);
+}
+
+.hero-inner {
+  position: relative; z-index: 2;
+  padding: 0 5vw;
+  max-width: 1140px; margin: 0 auto; width: 100%;
+  padding-top: 68px;
+}
+
+.hero-pill {
+  display: inline-flex; align-items: center; gap: .5em;
+  font-family: var(--font-c); font-size: .72rem;
+  letter-spacing: .24em; text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid rgba(0,194,255,.28);
+  padding: .38em .95em; border-radius: 2px;
+  margin-bottom: 1.8rem;
+}
+.hero-pill-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent);
+  animation: blink 2s ease infinite;
+}
+@keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(1.5)} }
+
+.hero-h1 {
+  font-family: var(--font-d);
+  font-size: clamp(3.2rem, 9.5vw, 8.5rem);
+  line-height: .93; letter-spacing: .02em;
+  margin-bottom: 1.4rem;
+}
+.hero-h1 .blue { color: var(--accent); display: block; }
+.hero-h1 .sub3 {
+  display: block;
+  font-family: var(--font-c);
+  font-size: .48em; letter-spacing: .3em;
+  color: var(--grey);
+}
+
+.hero-p {
+  max-width: 460px; color: var(--grey2);
+  font-size: .95rem; margin-bottom: 2.5rem;
+}
+
+.hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.hero-stats {
+  display: flex; gap: 2.5rem; margin-top: 4rem; flex-wrap: wrap;
+}
+.stat-n {
+  font-family: var(--font-d); font-size: 2.4rem;
+  color: var(--accent); line-height: 1;
+}
+.stat-l {
+  font-family: var(--font-c); font-size: .68rem;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--grey);
+}
+
+/* ==============================================
+   PRESTATIONS
+============================================== */
+#view-prestations { background: var(--dark); }
+
+.presta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+
+.presta-card {
+  background: var(--card);
+  padding: 2.5rem 2rem;
+  position: relative; overflow: hidden;
+  transition: background var(--ease);
+}
+.presta-card:hover { background: var(--card2); }
+.presta-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; width: 3px; height: 0;
+  background: var(--accent);
+  transition: height .4s ease;
+}
+.presta-card:hover::before { height: 100%; }
+.presta-card.feat { background: linear-gradient(145deg, #161616, #0d1926); }
+
+.presta-icon { font-size: 2rem; margin-bottom: 1.2rem; display: block; }
+.presta-tag {
+  font-family: var(--font-c); font-size: .68rem;
+  letter-spacing: .24em; text-transform: uppercase;
+  color: var(--accent); display: block; margin-bottom: .4rem;
+}
+.presta-name { font-family: var(--font-d); font-size: 1.8rem; margin-bottom: .8rem; }
+.presta-desc { color: var(--grey); font-size: .88rem; line-height: 1.65; margin-bottom: 1.2rem; }
+.presta-items { list-style: none; display: flex; flex-direction: column; gap: .4rem; }
+.presta-items li {
+  font-size: .82rem; color: #999;
+  display: flex; gap: .5em; align-items: flex-start;
+}
+.presta-items li::before { content: '—'; color: var(--accent); flex-shrink: 0; }
+
+.badge-pop {
+  position: absolute; top: 1.2rem; right: 1.2rem;
+  background: var(--accent); color: var(--black);
+  font-family: var(--font-c); font-size: .62rem;
+  font-weight: 700; letter-spacing: .18em;
+  text-transform: uppercase; padding: .28em .75em;
+  border-radius: 2px;
+}
+
+/* ==============================================
+   AVANT / APRÈS
+============================================== */
+#view-avantapres { background: var(--black); }
+
+.ba-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 1.4rem;
+}
+
+.ba-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  overflow: hidden;
+  transition: all var(--ease);
+}
+.ba-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0,194,255,.25);
+  box-shadow: 0 16px 48px rgba(0,0,0,.5);
+}
+
+.ba-imgs {
+  display: flex; height: 220px; position: relative;
+}
+.ba-side { flex: 1; position: relative; overflow: hidden; }
+.ba-side-img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center;
+}
+.ba-ph {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3.5rem;
+}
+.ba-ph.dirty  { background: linear-gradient(135deg, #120e0a, #1a1408); }
+.ba-ph.clean  { background: linear-gradient(135deg, #061220, #091c30); }
+.ba-chip {
+  position: absolute; bottom: .6rem;
+  font-family: var(--font-c); font-size: .62rem;
+  letter-spacing: .18em; text-transform: uppercase;
+  padding: .25em .65em; border-radius: 2px;
+}
+.ba-side:first-child .ba-chip { left: .6rem; background: rgba(0,0,0,.7); color: var(--grey); }
+.ba-side:last-child  .ba-chip { right: .6rem; background: var(--accent); color: var(--black); font-weight: 700; }
+.ba-sep {
+  position: absolute; top: 0; bottom: 0; left: 50%;
+  width: 2px; background: rgba(255,255,255,.7);
+  z-index: 2; transform: translateX(-50%);
+}
+
+.ba-bottom { padding: 1.1rem 1.3rem; }
+.ba-client { font-family: var(--font-c); font-size: .78rem; font-weight: 700; letter-spacing: .1em; }
+.ba-formula { font-size: .74rem; color: var(--grey); margin-top: .15rem; }
+.ba-stars { color: var(--gold); font-size: .72rem; letter-spacing: .06em; }
+.ba-quote {
+  padding: 0 1.3rem .9rem;
+  font-style: italic; color: var(--grey);
+  font-size: .83rem; line-height: 1.55;
+}
+
+.ba-cta { text-align: center; margin-top: 3rem; }
+.ba-cta p {
+  font-size: .8rem; color: var(--grey);
+  margin-bottom: 1.2rem; font-style: italic;
+}
+
+/* ==============================================
+   TARIFS
+============================================== */
+#view-tarifs { background: var(--dark); }
+
+.tarifs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.tarif-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 2.2rem 1.8rem;
+  position: relative;
+  display: flex; flex-direction: column;
+  transition: all var(--ease);
+}
+.tarif-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0,194,255,.25);
+  box-shadow: 0 16px 48px rgba(0,0,0,.5);
+}
+.tarif-card.pop {
+  border-color: var(--accent);
+  background: linear-gradient(145deg, #161616, #0b1a28);
+}
+.t-pop-badge {
+  position: absolute; top: -1px; left: 50%; transform: translateX(-50%);
+  background: var(--accent); color: var(--black);
+  font-family: var(--font-c); font-size: .62rem;
+  font-weight: 700; letter-spacing: .18em;
+  text-transform: uppercase; padding: .25em 1.1em;
+  border-radius: 0 0 4px 4px;
+}
+
+.t-name { font-family: var(--font-d); font-size: 1.9rem; letter-spacing: .04em; }
+.t-sub {
+  font-family: var(--font-c); font-size: .7rem;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--grey); margin-bottom: 1.6rem;
+}
+
+.t-rows { display: flex; flex-direction: column; gap: 0; margin-bottom: 1.6rem; }
+.t-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: .55rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.t-row:last-child { border-bottom: none; }
+.t-veh {
+  font-family: var(--font-c); font-size: .78rem;
+  letter-spacing: .08em; text-transform: uppercase;
+  color: #999;
+}
+.t-price { font-family: var(--font-d); font-size: 1.35rem; color: var(--accent); }
+.t-price.gold { color: var(--gold); }
+
+.t-feats { list-style: none; flex: 1; display: flex; flex-direction: column; gap: .5rem; margin-bottom: 1.6rem; }
+.t-feats li { font-size: .8rem; color: #999; display: flex; gap: .5em; }
+.t-feats li::before { content: '✓'; color: var(--accent); flex-shrink: 0; }
+
+.t-extra {
+  background: var(--card); border: 1px dashed var(--border);
+  border-radius: var(--r); padding: 2rem;
+  text-align: center;
+}
+.t-extra strong { font-family: var(--font-d); font-size: 1.4rem; color: var(--gold); display: block; margin-bottom: .4rem; }
+.t-extra p { font-size: .85rem; color: var(--grey); margin-bottom: 1rem; }
+
+/* ==============================================
+   RÉSERVATION (FORMULAIRE SIMPLIFIÉ)
+============================================== */
+#view-rdv { background: var(--black); }
+
+.rdv-form {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r);
+  padding: 2.5rem 2.5rem 2rem;
+}
+
+.f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 1.2rem; }
+.f-row.single { grid-template-columns: 1fr; }
+
+.f-group { display: flex; flex-direction: column; gap: .45rem; }
+.f-label {
+  font-family: var(--font-c); font-size: .7rem;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--grey);
+}
+
+.f-input, .f-select {
+  background: var(--dark);
+  border: 1px solid var(--border);
+  color: var(--white);
+  font-family: var(--font-b);
+  font-size: .92rem; font-weight: 300;
+  padding: .8em 1em;
+  border-radius: var(--r);
+  outline: none;
+  transition: border-color var(--ease);
+  width: 100%;
+}
+.f-input:focus, .f-select:focus { border-color: var(--accent); }
+.f-input.err { border-color: var(--red); }
+.f-select {
+  appearance: none; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7' viewBox='0 0 10 7'%3E%3Cpath fill='%23666' d='M5 7L0 0h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right .9em center;
+  padding-right: 2.2em;
+}
+.f-select option { background: var(--dark); }
+
+.f-actions { text-align: center; margin-top: 1.8rem; }
+.f-actions .btn { padding: 1em 3.5em; font-size: .92rem; }
+.f-note {
+  text-align: center; margin-top: .9rem;
+  font-size: .76rem; color: var(--grey); font-style: italic;
+}
+
+/* Success */
+.rdv-ok {
+  display: none; text-align: center;
+  background: var(--card); border: 1px solid rgba(34,197,94,.3);
+  border-radius: var(--r); padding: 3rem 2rem;
+}
+.rdv-ok.show { display: block; }
+.rdv-ok-icon { font-size: 3rem; display: block; margin-bottom: 1rem; }
+.rdv-ok h3 { font-family: var(--font-d); font-size: 2rem; color: var(--green); margin-bottom: .5rem; }
+.rdv-ok p { color: var(--grey); margin-bottom: 1.5rem; font-size: .9rem; }
+
+/* Futur paiement — zone réservée, masquée */
+/* [PAYMENT_SLOT] Intégrer ici Stripe / Lydia / etc. */
+/* .payment-block { ... } */
+
+/* ==============================================
+   CONTACT
+============================================== */
+#view-contact { background: var(--dark); }
+
+.contact-cols {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: start;
+  max-width: 900px; margin: 0 auto; padding: 0 5vw;
+}
+
+.c-items { display: flex; flex-direction: column; gap: 2rem; }
+.c-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+.c-icon {
+  width: 44px; height: 44px; flex-shrink: 0;
+  background: rgba(0,194,255,.07);
+  border: 1px solid rgba(0,194,255,.18);
+  border-radius: var(--r);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+}
+.c-label { font-family: var(--font-c); font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--grey); }
+.c-val { font-size: .92rem; color: var(--white); margin-top: .15rem; line-height: 1.55; }
+.c-val a:hover { color: var(--accent); transition: color var(--ease); }
+
+.c-socials { display: flex; gap: .8rem; margin-top: .5rem; }
+.c-soc {
+  width: 38px; height: 38px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r);
+  display: flex; align-items: center; justify-content: center;
+  font-size: .95rem; color: var(--grey);
+  transition: all var(--ease);
+}
+.c-soc:hover { border-color: var(--accent); color: var(--accent); background: rgba(0,194,255,.06); }
+
+.c-map {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); height: 300px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: .8rem; text-align: center; padding: 1.5rem;
+}
+.c-map-icon { font-size: 2.2rem; }
+.c-map-addr { font-family: var(--font-c); font-size: .8rem; letter-spacing: .08em; color: #aaa; line-height: 1.6; }
+.c-map-link {
+  display: inline-flex; align-items: center; gap: .4em;
+  color: var(--accent); font-family: var(--font-c);
+  font-size: .75rem; letter-spacing: .14em; text-transform: uppercase;
+  border: 1px solid rgba(0,194,255,.3); padding: .45em 1.1em;
+  border-radius: var(--r); transition: all var(--ease); margin-top: .4rem;
+}
+.c-map-link:hover { background: rgba(0,194,255,.08); border-color: var(--accent); }
+
+/* ==============================================
+   FOOTER
+============================================== */
+.site-footer {
+  background: #060606;
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 5vw;
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: .8rem;
+}
+.footer-logo { font-family: var(--font-d); font-size: 1.15rem; }
+.footer-logo em { color: var(--accent); font-style: normal; }
+.footer-copy { font-family: var(--font-c); font-size: .7rem; letter-spacing: .1em; color: var(--grey); }
+
+/* ==============================================
+   ADMIN / TABLEAU DE BORD GARAGE
+============================================== */
+#view-admin {
+  background: #0c0c0c;
+  min-height: 100vh;
+}
+
+.admin-bar {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 200; height: 60px;
+  background: #060606;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3vw;
+}
+.admin-bar-logo { font-family: var(--font-d); font-size: 1.3rem; color: var(--accent); }
+.admin-bar-title { font-family: var(--font-c); font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--grey); }
+.admin-bar-out {
+  font-family: var(--font-c); font-size: .75rem; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--grey);
+  background: none; border: 1px solid var(--border);
+  padding: .4em 1em; border-radius: var(--r);
+  transition: all var(--ease);
+}
+.admin-bar-out:hover { border-color: var(--red); color: var(--red); }
+
+.admin-body { padding: 80px 3vw 3rem; }
+
+/* Login */
+.admin-login {
+  max-width: 380px; margin: 8rem auto;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 2.5rem 2rem; text-align: center;
+}
+.admin-login h2 { font-family: var(--font-d); font-size: 1.8rem; margin-bottom: .3rem; }
+.admin-login p { color: var(--grey); font-size: .85rem; margin-bottom: 2rem; }
+.admin-login .f-input { margin-bottom: 1rem; text-align: left; }
+
+/* KPI bar */
+.kpi-bar {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem; margin-bottom: 2rem;
+}
+.kpi {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); padding: 1.2rem 1.5rem;
+}
+.kpi-n { font-family: var(--font-d); font-size: 2.2rem; color: var(--accent); line-height: 1; }
+.kpi-l { font-family: var(--font-c); font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: var(--grey); margin-top: .2rem; }
+
+/* Tabs */
+.admin-tabs { display: flex; gap: .5rem; margin-bottom: 1.5rem; }
+.admin-tab {
+  font-family: var(--font-c); font-size: .78rem;
+  letter-spacing: .14em; text-transform: uppercase;
+  background: var(--card); border: 1px solid var(--border);
+  color: var(--grey); padding: .55em 1.3em;
+  border-radius: var(--r); transition: all var(--ease);
+}
+.admin-tab.active, .admin-tab:hover {
+  border-color: var(--accent); color: var(--accent);
+  background: rgba(0,194,255,.06);
+}
+
+/* Table */
+.admin-table-wrap {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r); overflow: auto;
+}
+.admin-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+.admin-table th {
+  font-family: var(--font-c); font-size: .68rem;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--grey); text-align: left;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--border);
+}
+.admin-table td {
+  padding: .9rem 1.2rem;
+  font-size: .88rem;
+  border-bottom: 1px solid rgba(39,39,39,.5);
+  vertical-align: middle;
+}
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover td { background: rgba(255,255,255,.02); }
+
+.status-pill {
+  display: inline-block;
+  font-family: var(--font-c); font-size: .65rem;
+  font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  padding: .25em .8em; border-radius: 2px;
+}
+.s-new    { background: rgba(0,194,255,.12); color: var(--accent); }
+.s-confirmed { background: rgba(34,197,94,.12); color: var(--green); }
+.s-done   { background: rgba(100,100,100,.2); color: var(--grey); }
+
+.admin-actions { display: flex; gap: .5rem; }
+.act-btn {
+  font-family: var(--font-c); font-size: .65rem;
+  letter-spacing: .12em; text-transform: uppercase;
+  padding: .28em .75em; border-radius: 2px;
+  border: 1px solid var(--border); background: none;
+  color: var(--grey); transition: all var(--ease);
+}
+.act-confirm:hover { border-color: var(--green); color: var(--green); }
+.act-done:hover   { border-color: var(--grey2); color: var(--white); }
+.act-del:hover    { border-color: var(--red); color: var(--red); }
+
+/* Empty state */
+.empty-state {
+  text-align: center; padding: 4rem 2rem;
+  font-family: var(--font-c); font-size: .85rem;
+  letter-spacing: .12em; text-transform: uppercase; color: var(--grey);
+}
+
+/* Placeholder future paiement */
+.payment-future {
+  background: var(--card); border: 1px dashed rgba(201,169,110,.25);
+  border-radius: var(--r); padding: 1rem 1.5rem;
+  display: flex; align-items: center; gap: 1rem;
+  margin-top: 1.5rem; opacity: .5;
+  cursor: not-allowed;
+}
+.payment-future-icon { font-size: 1.4rem; }
+.payment-future-text { font-size: .8rem; color: var(--grey); }
+.payment-future-badge {
+  margin-left: auto;
+  font-family: var(--font-c); font-size: .6rem; font-weight: 700;
+  letter-spacing: .18em; text-transform: uppercase;
+  background: rgba(201,169,110,.1); color: var(--gold);
+  border: 1px solid rgba(201,169,110,.2);
+  padding: .25em .7em; border-radius: 2px;
+}
+
+/* ==============================================
+   RESPONSIVE
+============================================== */
+@media (max-width: 860px) {
+  .nav-links { display: none; }
+  .burger { display: flex; }
+  .contact-cols { grid-template-columns: 1fr; gap: 2rem; }
+  .c-map { height: 220px; }
+}
+@media (max-width: 600px) {
+  .f-row { grid-template-columns: 1fr; }
+  .tarifs-grid { grid-template-columns: 1fr; }
+  .presta-grid { grid-template-columns: 1fr; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .site-footer { flex-direction: column; text-align: center; }
+  .hero-stats { gap: 1.5rem; }
+  .rdv-form { padding: 1.5rem 1.2rem; }
+}
+@media (max-width: 500px) {
+  .admin-tabs { flex-wrap: wrap; }
+}
+
+/* Fade anim */
+.view.active { animation: fadeUp .35s ease; }
+@keyframes fadeUp { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav id="mainNav">
+  <a class="nav-logo" href="#" onclick="go('home');return false">SPEED<em>WASH</em>38</a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="go('home');return false"         data-view="home">Accueil</a></li>
+    <li><a href="#" onclick="go('formules');return false"     data-view="formules">Formules &amp; Tarifs</a></li>
+    <li><a href="#" onclick="go('avantapres');return false"   data-view="avantapres">Avant / Après</a></li>
+    <li><a href="#" onclick="go('contact');return false"      data-view="contact">Contact</a></li>
+    <li><a href="#" onclick="go('rdv');return false"          data-view="rdv" class="nav-rdv">Prendre RDV</a></li>
+  </ul>
+  <button class="burger" id="burgerBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<nav class="mob-menu" id="mobMenu">
+  <a href="#" onclick="go('home');closeNav();return false">Accueil</a>
+  <a href="#" onclick="go('formules');closeNav();return false">Formules &amp; Tarifs</a>
+  <a href="#" onclick="go('avantapres');closeNav();return false">Avant / Après</a>
+  <a href="#" onclick="go('contact');closeNav();return false">Contact</a>
+  <a href="#" onclick="go('rdv');closeNav();return false" class="nav-rdv">Prendre RDV</a>
+</nav>
+
+<!-- ====================================================
+     HOME
+===================================================== -->
+<div id="view-home" class="view active">
+  <div class="hero-glow"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="hero-inner pt">
+    <div class="hero-pill"><span class="hero-pill-dot"></span>Fontaine · Grenoble · 38</div>
+    <h1 class="hero-h1">
+      VOTRE VOITURE<br>
+      <span class="blue">COMME NEUVE.</span>
+      <span class="sub3" style="font-size:.28em;letter-spacing:.18em">Nettoyage auto &amp; Detailing · Grenoble · Fontaine 38</span>
+    </h1>
+    <p class="hero-p">Spécialiste du nettoyage voiture intérieur/extérieur et du polish automobile à Fontaine, Grenoble. Des résultats professionnels, des techniques de pointe.</p>
+    <div class="hero-btns">
+      <a class="btn btn-p" href="#" onclick="go('rdv');return false">Prendre RDV</a>
+      <a class="btn btn-o" href="#" onclick="go('formules');return false">Nos formules</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-n">4</div><div class="stat-l">Formules</div></div>
+      <div><div class="stat-n">100<small style="font-size:.55em">%</small></div><div class="stat-l">Satisfaits</div></div>
+      <div><div class="stat-n">38</div><div class="stat-l">Isère</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================
+     FORMULES & TARIFS (fusionné)
+===================================================== -->
+<div id="view-formules" class="view pt">
+  <div class="section-wrap">
+    <div class="s-head">
+      <span class="s-label">Nettoyage auto professionnel · Grenoble</span>
+      <h2 class="s-title">FORMULES &amp; TARIFS</h2>
+      <p class="s-sub">Chaque formule incluse son prix. Transparent, sans surprise.</p>
+    </div>
+
+    <!-- GRILLE FORMULES+TARIFS : 1 card = 1 formule + son prix -->
+    <div class="tarifs-grid">
+
+      <!-- A+ -->
+      <div class="tarif-card">
+        <span class="presta-icon">🚿</span>
+        <h3 class="t-name">A+</h3>
+        <div class="t-sub">Nettoyage complet intérieur</div>
+        <p class="presta-desc" style="margin-bottom:1rem">Idéale pour intérieurs très sales. Redonne de l'éclat à votre habitacle.</p>
+        <ul class="t-feats" style="margin-bottom:1.2rem">
+          <li>Nettoyage complet habitacle</li>
+          <li>Désinfection totale</li>
+          <li>Moquettes, sièges, plastiques</li>
+          <li>Vitres intérieures &amp; plafond</li>
+        </ul>
+        <div class="t-rows" style="margin-bottom:1.4rem">
+          <div class="t-row"><span class="t-veh">🚗 Citadine / Berline</span><span class="t-price">65€</span></div>
+          <div class="t-row"><span class="t-veh">🚙 SUV / Monospace</span><span class="t-price">80€</span></div>
+          <div class="t-row"><span class="t-veh">🚐 Grand SUV / Utilitaire</span><span class="t-price">95€</span></div>
+        </div>
+        <a class="btn btn-o btn-full" href="#" onclick="go('rdv');return false">Réserver</a>
+      </div>
+
+      <!-- A++ -->
+      <div class="tarif-card pop">
+        <div class="t-pop-badge">Le + choisi</div>
+        <span class="presta-icon">✨</span>
+        <h3 class="t-name">A++</h3>
+        <div class="t-sub">Nettoyage profond &amp; complet</div>
+        <p class="presta-desc" style="margin-bottom:1rem">Idéale avant revente. Offre une seconde vie à votre véhicule.</p>
+        <ul class="t-feats" style="margin-bottom:1.2rem">
+          <li>Tout le contenu A+ inclus</li>
+          <li>Nettoyage minutieux en profondeur</li>
+          <li>Machines de pointe</li>
+          <li>Anti-tâches incrustées</li>
+        </ul>
+        <div class="t-rows" style="margin-bottom:1.4rem">
+          <div class="t-row"><span class="t-veh">🚗 Citadine / Berline</span><span class="t-price">110€</span></div>
+          <div class="t-row"><span class="t-veh">🚙 SUV / Monospace</span><span class="t-price">130€</span></div>
+          <div class="t-row"><span class="t-veh">🚐 Grand SUV / Utilitaire</span><span class="t-price">160€</span></div>
+        </div>
+        <a class="btn btn-p btn-full" href="#" onclick="go('rdv');return false">Réserver</a>
+      </div>
+
+      <!-- DÉTAILING -->
+      <div class="tarif-card">
+        <span class="presta-icon">🔬</span>
+        <h3 class="t-name" style="color:var(--gold)">DÉTAILING</h3>
+        <div class="t-sub">Finition showroom</div>
+        <p class="presta-desc" style="margin-bottom:1rem">Pour les perfectionnistes. Chaque matériau travaillé avec précision.</p>
+        <ul class="t-feats" style="margin-bottom:1.2rem">
+          <li>Polish &amp; protection carrosserie</li>
+          <li>Traitement surface par surface</li>
+          <li>Résultat showroom garanti</li>
+          <li>Délai adapté à votre véhicule</li>
+        </ul>
+        <div class="t-rows" style="margin-bottom:1.4rem">
+          <div class="t-row"><span class="t-veh">🚗 Citadine</span><span class="t-price gold">Sur devis</span></div>
+          <div class="t-row"><span class="t-veh">🚙 SUV</span><span class="t-price gold">Sur devis</span></div>
+          <div class="t-row"><span class="t-veh">🚐 Grand SUV</span><span class="t-price gold">Sur devis</span></div>
+        </div>
+        <a class="btn btn-o btn-full" href="#" onclick="go('contact');return false" style="border-color:var(--gold);color:var(--gold)">Demander un devis</a>
+      </div>
+
+      <!-- EXTRA -->
+      <div class="tarif-card" style="background:linear-gradient(135deg,#12100a,#1a1208)">
+        <span class="presta-icon">⚡</span>
+        <h3 class="t-name" style="color:var(--gold)">EXTRA</h3>
+        <div class="t-sub">Cas extrêmes · Sur devis</div>
+        <p class="presta-desc" style="margin-bottom:1rem">Véhicules abandonnés, partiellement carbonisés, retours de vol…</p>
+        <ul class="t-feats" style="margin-bottom:1.2rem">
+          <li>Cas extrêmes acceptés</li>
+          <li>Devis personnalisé</li>
+          <li>Sur rendez-vous uniquement</li>
+        </ul>
+        <div class="t-rows" style="margin-bottom:1.4rem">
+          <div class="t-row"><span class="t-veh">Tous véhicules</span><span class="t-price gold">Sur devis</span></div>
+        </div>
+        <a class="btn btn-o btn-full" href="#" onclick="go('contact');return false" style="border-color:var(--gold);color:var(--gold)">Nous contacter</a>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- ====================================================
+     AVANT / APRÈS
+===================================================== -->
+<div id="view-avantapres" class="view pt">
+  <div class="section-wrap">
+    <div class="s-head">
+      <span class="s-label">La preuve par l'image</span>
+      <h2 class="s-title">AVANT / APRÈS</h2>
+      <p class="s-sub">Les résultats parlent d'eux-mêmes.</p>
+    </div>
+    <div class="ba-grid">
+      <!-- Card 1 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-side"><div class="ba-ph dirty">🚗</div><span class="ba-chip">Avant</span></div>
+          <div class="ba-sep"></div>
+          <div class="ba-side"><div class="ba-ph clean">🚗</div><span class="ba-chip">Après</span></div>
+        </div>
+        <div class="ba-bottom">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="ba-client">Salim · BMW Série 5</div><div class="ba-formula">Formule A++</div></div>
+            <div class="ba-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="ba-quote">"Magnifique nettoyage ! On dirait qu'elle sort de concession."</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-side"><div class="ba-ph dirty">🚙</div><span class="ba-chip">Avant</span></div>
+          <div class="ba-sep"></div>
+          <div class="ba-side"><div class="ba-ph clean">🚙</div><span class="ba-chip">Après</span></div>
+        </div>
+        <div class="ba-bottom">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="ba-client">Lina · Renault Clio 5</div><div class="ba-formula">Formule A+</div></div>
+            <div class="ba-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="ba-quote">"Parfait, rien à dire."</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-side"><div class="ba-ph dirty">🚕</div><span class="ba-chip">Avant</span></div>
+          <div class="ba-sep"></div>
+          <div class="ba-side"><div class="ba-ph clean">🚕</div><span class="ba-chip">Après</span></div>
+        </div>
+        <div class="ba-bottom">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="ba-client">Mokhtar · Audi Q5</div><div class="ba-formula">Formule Détailing</div></div>
+            <div class="ba-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="ba-quote">"Tout simplement splendide. Un changement drastique."</p>
+      </div>
+      <!-- Card 4 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-side"><div class="ba-ph dirty">🚗</div><span class="ba-chip">Avant</span></div>
+          <div class="ba-sep"></div>
+          <div class="ba-side"><div class="ba-ph clean">🚗</div><span class="ba-chip">Après</span></div>
+        </div>
+        <div class="ba-bottom">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="ba-client">Soulaymane · Renault Clio 5</div><div class="ba-formula">Formule A++</div></div>
+            <div class="ba-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="ba-quote">"Un résultat bluffant, intérieur comme extérieur. Je recommande !"</p>
+      </div>
+      <!-- Card 5 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-side"><div class="ba-ph dirty">🚙</div><span class="ba-chip">Avant</span></div>
+          <div class="ba-sep"></div>
+          <div class="ba-side"><div class="ba-ph clean">🚙</div><span class="ba-chip">Après</span></div>
+        </div>
+        <div class="ba-bottom">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="ba-client">Lisa · MINI Cooper</div><div class="ba-formula">Formule A+</div></div>
+            <div class="ba-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="ba-quote">"Travail très professionnel, on voit tout de suite la différence."</p>
+      </div>
+      <!-- Card 6 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-side"><div class="ba-ph dirty">🚗</div><span class="ba-chip">Avant</span></div>
+          <div class="ba-sep"></div>
+          <div class="ba-side"><div class="ba-ph clean">🚗</div><span class="ba-chip">Après</span></div>
+        </div>
+        <div class="ba-bottom">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start">
+            <div><div class="ba-client">Nina · Fiat 500</div><div class="ba-formula">Formule A+</div></div>
+            <div class="ba-stars">★★★★★</div>
+          </div>
+        </div>
+        <p class="ba-quote">"Service impeccable, ma voiture n'a jamais été aussi propre."</p>
+      </div>
+    </div>
+    <div class="ba-cta">
+      <p>📸 Remplacez les emojis par vos vraies photos avant/après</p>
+      <a class="btn btn-p" href="#" onclick="go('rdv');return false">Réserver maintenant</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- ====================================================
+     RDV — FORMULAIRE SIMPLIFIÉ
+===================================================== -->
+<div id="view-rdv" class="view pt">
+  <div class="section-wrap sm">
+    <div class="s-head">
+      <span class="s-label">Rapide &amp; simple</span>
+      <h2 class="s-title">PRENDRE RDV</h2>
+      <p class="s-sub">Remplissez le formulaire, on vous confirme sous 24h.</p>
+    </div>
+
+    <div class="rdv-form" id="rdvForm">
+      <div class="f-row">
+        <div class="f-group">
+          <label class="f-label" for="f-prenom">Prénom *</label>
+          <input class="f-input" type="text" id="f-prenom" placeholder="Votre prénom" autocomplete="given-name">
+        </div>
+        <div class="f-group">
+          <label class="f-label" for="f-tel">Téléphone *</label>
+          <input class="f-input" type="tel" id="f-tel" placeholder="06 17 68 66 16" autocomplete="tel">
+        </div>
+      </div>
+      <div class="f-row">
+        <div class="f-group">
+          <label class="f-label" for="f-date">Date *</label>
+          <input class="f-input" type="date" id="f-date">
+        </div>
+        <div class="f-group">
+          <label class="f-label" for="f-heure">Heure *</label>
+          <select class="f-select" id="f-heure">
+            <option value="">— Choisir —</option>
+            <option>08h00</option>
+            <option>09h00</option>
+            <option>10h00</option>
+            <option>11h00</option>
+            <option>14h00</option>
+            <option>15h00</option>
+            <option>16h00</option>
+            <option>17h00</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="f-actions">
+        <button class="btn btn-p" onclick="submitRdv()">Envoyer ma demande</button>
+      </div>
+      <p class="f-note">Confirmation par téléphone sous 24h — <a href="tel:0617686616" style="color:var(--accent)">06 17 68 66 16</a></p>
+
+      <!-- ZONE PAIEMENT FUTUR — masquée, architecture prête -->
+      <div class="payment-future" title="Fonctionnalité à venir">
+        <span class="payment-future-icon">💳</span>
+        <span class="payment-future-text">Paiement &amp; acompte en ligne — disponible prochainement</span>
+        <span class="payment-future-badge">Bientôt</span>
+      </div>
+      <!-- /ZONE PAIEMENT -->
+    </div>
+
+    <div class="rdv-ok" id="rdvOk">
+      <span class="rdv-ok-icon">✅</span>
+      <h3>DEMANDE ENVOYÉE !</h3>
+      <p>Merci <strong id="ok-name"></strong> ! Nous vous rappelons pour confirmer votre créneau.</p>
+      <a class="btn btn-o" href="#" onclick="resetRdv();return false">Nouvelle demande</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- ====================================================
+     CONTACT
+===================================================== -->
+<div id="view-contact" class="view pt">
+  <div class="section-wrap">
+    <div class="s-head">
+      <span class="s-label">On est là</span>
+      <h2 class="s-title">CONTACT</h2>
+    </div>
+  </div>
+  <div class="contact-cols">
+    <div class="c-items">
+      <div class="c-item">
+        <div class="c-icon">📍</div>
+        <div>
+          <div class="c-label">Adresse</div>
+          <div class="c-val">14 Rue Maréchal Joffre<br>38600 Fontaine (Grenoble)</div>
+        </div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">📱</div>
+        <div>
+          <div class="c-label">Téléphone</div>
+          <div class="c-val"><a href="tel:0617686616">06 17 68 66 16</a></div>
+        </div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">✉️</div>
+        <div>
+          <div class="c-label">Email</div>
+          <div class="c-val"><a href="/cdn-cgi/l/email-protection#7003001515140711031843483019131c1f05145e131f1d"><span class="__cf_email__" data-cfemail="99eae9fcfcfdeef8eaf1aaa1d9f0faf5f6ecfdb7faf6f4">[email&#160;protected]</span></a></div>
+        </div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon">🕐</div>
+        <div>
+          <div class="c-label">Horaires</div>
+          <div class="c-val">Lun – Sam : 8h00 – 19h00<br>Dimanche : sur RDV</div>
+        </div>
+      </div>
+      <div>
+        <div class="c-label" style="margin-bottom:.6rem">Réseaux sociaux</div>
+        <div class="c-socials">
+          <a class="c-soc" href="https://www.instagram.com/speedwash38/" target="_blank" title="Instagram">📸</a>
+          <a class="c-soc" href="https://wa.me/33617686616" target="_blank" title="WhatsApp">💬</a>
+          <!-- Facebook non trouvé — à renseigner -->
+        </div>
+      </div>
+    </div>
+    <div class="c-map">
+      <div class="c-map-icon">🗺️</div>
+      <div class="c-map-addr">14 Rue Maréchal Joffre<br>38600 Fontaine</div>
+      <a class="c-map-link" href="https://www.google.com/maps/place/Speedwash38/@45.1883776,5.6961697" target="_blank">📍 Voir sur Google Maps</a>
+    </div>
+  </div>
+  <div style="height:3rem"></div>
+
+</div>
+
+<!-- ====================================================
+     ADMIN — ACCÈS GARAGE (masqué par défaut)
+===================================================== -->
+<div id="view-admin" class="view">
+  <div class="admin-bar">
+    <div class="admin-bar-logo">SW38</div>
+    <div class="admin-bar-title">Interface Garage</div>
+    <button class="admin-bar-out" onclick="adminLogout()">Déconnexion</button>
+  </div>
+  <div class="admin-body">
+
+    <!-- LOGIN -->
+    <div id="adminLogin" class="admin-login">
+      <h2>🔒 ACCÈS GARAGE</h2>
+      <p>Réservé au personnel Speedwash38</p>
+      <input class="f-input" type="password" id="adminPwd" placeholder="Mot de passe" onkeydown="if(event.key==='Enter')adminLogin()">
+      <button class="btn btn-p btn-full" onclick="adminLogin()" style="margin-top:.5rem">Connexion</button>
+      <p id="loginErr" style="color:var(--red);font-size:.78rem;margin-top:.6rem;display:none">Mot de passe incorrect</p>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="adminDash" style="display:none">
+
+      <div class="kpi-bar" id="kpiBar"></div>
+
+      <div class="admin-tabs">
+        <button class="admin-tab active" onclick="filterRdv('all',this)">Toutes</button>
+        <button class="admin-tab" onclick="filterRdv('new',this)">Nouvelles</button>
+        <button class="admin-tab" onclick="filterRdv('confirmed',this)">Confirmées</button>
+        <button class="admin-tab" onclick="filterRdv('done',this)">Terminées</button>
+      </div>
+
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Prénom</th>
+              <th>Téléphone</th>
+              <th>Date</th>
+              <th>Heure</th>
+              <th>Statut</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="adminTbody"></tbody>
+        </table>
+        <div id="emptyState" class="empty-state" style="display:none">Aucune réservation pour ce filtre</div>
+      </div>
+
+      <!-- Zone paiement futur (architecture) -->
+      <!-- [PAYMENT_SLOT]
+           Intégrer ici :
+           - Stripe Terminal (paiement en boutique)
+           - Stripe Checkout (acompte en ligne)
+           - Lydia Pro / SumUp selon préférence
+           Structure JSON réservation déjà prête avec champ "paid: false"
+      -->
+      <div class="payment-future" style="max-width:500px;margin-top:1.5rem">
+        <span class="payment-future-icon">💳</span>
+        <div class="payment-future-text">
+          <strong style="color:var(--gold);font-size:.82rem">Paiement &amp; acompte en ligne</strong><br>
+          Stripe / Lydia Pro — à intégrer ici
+        </div>
+        <span class="payment-future-badge">Bientôt</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ====================================================
+     JAVASCRIPT
+===================================================== -->
+<script>
+/* ==========================================
+   STORAGE
+   Structure JSON : { id, prenom, tel, date, heure, status, created, reviewSmsSent }
+   - status : 'new' | 'confirmed' | 'done'
+   - reviewSmsSent : false (futur hook avis Google)
+   Prêt pour sync API/backend
+========================================== */
+const STORE_KEY = 'sw38_rdv_v1';
+const ADMIN_PWD = 'speedwash2024'; // ← MODIFIER
+
+function loadRdvs() {
+  try { return JSON.parse(localStorage.getItem(STORE_KEY)) || []; } catch { return []; }
+}
+function saveRdvs(data) {
+  localStorage.setItem(STORE_KEY, JSON.stringify(data));
+}
+
+/* ==========================================
+   NAVIGATION — va directement à la bonne section
+   sans jamais revenir sur home par défaut
+========================================== */
+function go(viewId) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  const el = document.getElementById('view-' + viewId);
+  if (el) {
+    el.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  // Met à jour l'état actif dans la nav
+  document.querySelectorAll('[data-view]').forEach(a => {
+    a.classList.toggle('active', a.dataset.view === viewId);
+  });
+  // Cache le menu mobile s'il est ouvert
+  closeNav();
+}
+
+/* Burger */
+const burgerBtn = document.getElementById('burgerBtn');
+const mobMenu   = document.getElementById('mobMenu');
+burgerBtn.addEventListener('click', () => {
+  burgerBtn.classList.toggle('open');
+  mobMenu.classList.toggle('open');
+});
+function closeNav() {
+  burgerBtn.classList.remove('open');
+  mobMenu.classList.remove('open');
+}
+
+/* Nav scroll */
+window.addEventListener('scroll', () => {
+  document.getElementById('mainNav').classList.toggle('compact', window.scrollY > 30);
+});
+
+/* ==========================================
+   FORMULAIRE RDV — 4 champs uniquement
+========================================== */
+document.addEventListener('DOMContentLoaded', () => {
+  const d = document.getElementById('f-date');
+  if (d) d.min = new Date().toISOString().split('T')[0];
+});
+
+function submitRdv() {
+  const prenom = document.getElementById('f-prenom');
+  const tel    = document.getElementById('f-tel');
+  const date   = document.getElementById('f-date');
+  const heure  = document.getElementById('f-heure');
+
+  [prenom, tel, date, heure].forEach(el => el.classList.remove('err'));
+
+  let ok = true;
+  if (!prenom.value.trim()) { prenom.classList.add('err'); ok = false; }
+  if (!tel.value.trim())    { tel.classList.add('err');    ok = false; }
+  if (!date.value)          { date.classList.add('err');   ok = false; }
+  if (!heure.value)         { heure.classList.add('err');  ok = false; }
+  if (!ok) return;
+
+  const rdvs = loadRdvs();
+  const entry = {
+    id:             Date.now(),
+    prenom:         prenom.value.trim(),
+    tel:            tel.value.trim(),
+    date:           date.value,
+    heure:          heure.value,
+    status:         'new',
+    created:        new Date().toISOString(),
+    reviewSmsSent:  false,   // [REVIEW_SLOT] passer à true après envoi SMS avis Google
+    paid:           false,   // [STRIPE_SLOT] passer à true après paiement confirmé
+    stripeSessionId: null    // [STRIPE_SLOT] stocker l'ID session Stripe
+  };
+  rdvs.push(entry);
+  saveRdvs(rdvs);
+
+  document.getElementById('ok-name').textContent = entry.prenom;
+  document.getElementById('rdvForm').style.display = 'none';
+  document.getElementById('rdvOk').classList.add('show');
+}
+
+function resetRdv() {
+  document.getElementById('rdvForm').style.display = '';
+  document.getElementById('rdvOk').classList.remove('show');
+  ['f-prenom','f-tel','f-date','f-heure'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+}
+
+/* ==========================================
+   [STRIPE_SLOT] Paiement / Acompte en ligne
+   À intégrer quand prêt :
+   ------------------------------------------
+   async function initStripeCheckout(rdvId, amount) {
+     // 1. Appeler votre backend : POST /api/create-checkout-session
+     // 2. Rediriger vers stripe.redirectToCheckout({ sessionId })
+     // 3. À la confirmation Stripe, mettre à jour entry.paid = true
+     //    et entry.stripeSessionId = sessionId
+   }
+   Clé publiable Stripe : pk_live_XXXXXXXXXXXXXXX
+========================================== */
+
+/* ==========================================
+   [REVIEW_SLOT] Avis Google — logique SMS future
+   À connecter à un service SMS (ex. Twilio, Brevo)
+   ------------------------------------------
+   Déclencheur : quand setStatus(id, 'done') est appelé
+   et que entry.reviewSmsSent === false
+   ------------------------------------------
+   async function sendGoogleReviewSms(rdv) {
+     // POST /api/send-sms avec :
+     // { to: rdv.tel, message: "Bonjour " + rdv.prenom +
+     //   ", merci pour votre confiance ! Laissez-nous un avis Google ici :
+     //   https://g.page/r/VOTRE_PLACE_ID/review" }
+     // Après succès : entry.reviewSmsSent = true, sauvegarder
+   }
+   Place ID Google : 0x478af39bed7f0b1b:0xd8febd9655b49f3f
+========================================== */
+
+/* ==========================================
+   ADMIN
+========================================== */
+let adminOk = false;
+let currentFilter = 'all';
+
+window.goAdmin = function() { go('admin'); };
+
+/* Clic logo 5× = accès admin */
+let logoClicks = 0;
+document.querySelector('.nav-logo').addEventListener('click', () => {
+  logoClicks++;
+  if (logoClicks >= 5) { logoClicks = 0; go('admin'); }
+});
+
+function adminLogin() {
+  const pwd = document.getElementById('adminPwd').value;
+  if (pwd === ADMIN_PWD) {
+    adminOk = true;
+    document.getElementById('adminLogin').style.display = 'none';
+    document.getElementById('adminDash').style.display  = 'block';
+    renderAdmin();
+  } else {
+    document.getElementById('loginErr').style.display = 'block';
+  }
+}
+
+function adminLogout() {
+  adminOk = false;
+  document.getElementById('adminLogin').style.display = 'block';
+  document.getElementById('adminDash').style.display  = 'none';
+  document.getElementById('adminPwd').value = '';
+  document.getElementById('loginErr').style.display = 'none';
+  go('home');
+}
+
+function filterRdv(filter, btn) {
+  currentFilter = filter;
+  document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderAdmin();
+}
+
+function renderAdmin() {
+  const rdvs     = loadRdvs();
+  const filtered = currentFilter === 'all' ? rdvs : rdvs.filter(r => r.status === currentFilter);
+
+  /* KPIs */
+  const kpiBar = document.getElementById('kpiBar');
+  const today  = new Date().toISOString().split('T')[0];
+  kpiBar.innerHTML = [
+    { n: rdvs.length,                                        l: 'Total RDV' },
+    { n: rdvs.filter(r => r.status === 'new').length,       l: 'Nouvelles' },
+    { n: rdvs.filter(r => r.date === today).length,         l: "Aujourd'hui" },
+    { n: rdvs.filter(r => r.status === 'confirmed').length, l: 'Confirmées' },
+  ].map(k => `<div class="kpi"><div class="kpi-n">${k.n}</div><div class="kpi-l">${k.l}</div></div>`).join('');
+
+  /* Table */
+  const tbody = document.getElementById('adminTbody');
+  const empty = document.getElementById('emptyState');
+
+  if (!filtered.length) {
+    tbody.innerHTML = '';
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+
+  const sorted = [...filtered].sort((a, b) => (a.date + a.heure).localeCompare(b.date + b.heure));
+
+  tbody.innerHTML = sorted.map((r, i) => {
+    const fmtDate  = r.date ? new Date(r.date).toLocaleDateString('fr-FR', { day:'2-digit', month:'short', year:'2-digit' }) : '—';
+    const statusMap = {
+      new:       '<span class="status-pill s-new">Nouvelle</span>',
+      confirmed: '<span class="status-pill s-confirmed">Confirmée</span>',
+      done:      '<span class="status-pill s-done">Terminée</span>',
+    };
+    // [STRIPE_SLOT] Badge paiement futur
+    const paidBadge = r.paid
+      ? '<span class="status-pill s-confirmed" style="font-size:.58rem">💳 Payé</span>'
+      : ''; // quand Stripe intégré : afficher badge
+
+    return `<tr>
+      <td style="color:var(--grey);font-size:.75rem">#${i+1}</td>
+      <td><strong>${r.prenom}</strong></td>
+      <td><a href="tel:${r.tel}" style="color:var(--accent)">${r.tel}</a></td>
+      <td>${fmtDate}</td>
+      <td>${r.heure}</td>
+      <td>${statusMap[r.status] || r.status} ${paidBadge}</td>
+      <td>
+        <div class="admin-actions">
+          ${r.status === 'new'       ? `<button class="act-btn act-confirm" onclick="setStatus(${r.id},'confirmed')">✓ Confirmer</button>` : ''}
+          ${r.status === 'confirmed' ? `<button class="act-btn act-done"    onclick="setStatus(${r.id},'done')">✓ Terminé</button>` : ''}
+          <button class="act-btn act-del" onclick="delRdv(${r.id})">✕</button>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+}
+
+function setStatus(id, status) {
+  const rdvs = loadRdvs().map(r => {
+    if (r.id !== id) return r;
+    const updated = { ...r, status };
+    // [REVIEW_SLOT] Quand RDV passe à 'done', déclencher SMS avis Google
+    if (status === 'done' && !r.reviewSmsSent) {
+      // sendGoogleReviewSms(updated); // ← décommenter quand SMS configuré
+      console.log('[REVIEW_SLOT] SMS avis Google à envoyer à', updated.tel);
+    }
+    return updated;
+  });
+  saveRdvs(rdvs);
+  renderAdmin();
+}
+
+function delRdv(id) {
+  if (!confirm('Supprimer cette réservation ?')) return;
+  saveRdvs(loadRdvs().filter(r => r.id !== id));
+  renderAdmin();
+}
+</script>
+<footer class="site-footer">
+  <div class="footer-logo">SPEED<em>WASH</em>38</div>
+  <div class="footer-copy">© 2024 Speedwash38 · Tous droits réservés · <a href="#" onclick="go('admin');return false" style="color:var(--border);transition:color .2s" onmouseover="this.style.color='var(--grey)'" onmouseout="this.style.color='var(--border)'">Admin</a></div>
+</footer>
+</body>
+</html>
